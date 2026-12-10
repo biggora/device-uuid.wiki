@@ -2,6 +2,8 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
+> Reviewed 2026-12-10 against device-uuid 3.0.7, published 2026-12-10.
+
 ## Start Here
 
 - [README](https://github.com/biggora/device-uuid#readme) - install instructions, quick starts, API reference, fingerprinting options, and examples.
@@ -14,5 +16,7 @@ This wiki is intentionally minimal. The maintained documentation lives in the re
 - Basic usage: see the README `Quick Start` section.
 - API details: see the README `API Reference` section.
 - Privacy-sensitive fingerprinting options: see the README asynchronous API and configuration sections.
+
+See the focused wiki pages for [installation](Installation), the [API reference](API-Reference), [FAQ](FAQ), and the [changelog summary](Changelog).
 
 Please update the README first when behavior, options, or examples change.
