@@ -1,7 +1,8 @@
 # Changelog summary
 
-## 3.0.7 — 2026-12-10
+## 3.1.0 — 2026-12-16
 
-- Remediated critical and high development dependency vulnerabilities and synchronized dependency metadata.
+- Added the `getDeviceId()` helper, which returns a browser device UUID and resolves to `null` on Node.js/SSR.
+- Added SSR guidance, usage examples, and packaged agent-facing documentation.
 
-The current published release is `3.0.7` (2026-12-10). For release notes and the complete history, see [CHANGELOG.md](https://github.com/biggora/device-uuid/blob/master/CHANGELOG.md) and [GitHub Releases](https://github.com/biggora/device-uuid/releases).
+The current published release is `3.1.0` (2026-12-16). For release notes and the complete history, see [CHANGELOG.md](https://github.com/biggora/device-uuid/blob/master/CHANGELOG.md) and [GitHub Releases](https://github.com/biggora/device-uuid/releases).
