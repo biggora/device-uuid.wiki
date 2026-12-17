@@ -2,7 +2,7 @@
 
 This wiki is intentionally minimal. The maintained documentation lives in the repository README and package metadata.
 
-> Reviewed 2026-12-16 against device-uuid 3.1.0, published 2026-12-16.
+> Reviewed 2026-12-17 against device-uuid 3.1.1, published 2026-12-17.
 
 ## Start Here
 
