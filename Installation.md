@@ -1,5 +1,7 @@
 # Installation
 
+> Reviewed 2026-12-24 against device-uuid 3.1.2.
+
 Install the published package:
 
 ```bash

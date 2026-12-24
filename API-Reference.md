@@ -1,5 +1,7 @@
 # API Reference
 
+> Reviewed 2026-12-24 against device-uuid 3.1.2.
+
 The main public API is `DeviceUUID`:
 
 - `get(customData?)` creates a synchronous UUID.

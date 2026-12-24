@@ -1,5 +1,7 @@
 # FAQ
 
+> Reviewed 2026-12-24 against device-uuid 3.1.2.
+
 ## Is advanced fingerprinting enabled by default?
 
 No. Canvas, WebGL, audio, font, and other advanced methods are opt-in.
